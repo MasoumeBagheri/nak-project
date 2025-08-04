@@ -5,12 +5,16 @@ import SignUp from "./features/auth/signup/signup-form";
 import Attribute from "./features/attribute/Attribute";
 import Dashboard from "./features/dashboard/dashboard";
 import ProtectedLayout from "./components/protected-layout/protected-layout";
-
-import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
 import Products from "./features/products/Products";
 
+import { ToastContainer } from "react-toastify";
+
+import { useNetworkStatus } from "./hooks/useNetworkStatus";
+
+import "react-toastify/dist/ReactToastify.css";
+
 function App() {
+  useNetworkStatus();
   return (
     <BrowserRouter>
       <Routes>
